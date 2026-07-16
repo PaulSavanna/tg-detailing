@@ -1,10 +1,13 @@
 import asyncio
+import logging
 from datetime import datetime, timedelta
 from aiogram import Bot, Dispatcher
 
 from bot.config import settings
 from bot.services.database import Database
 from bot.handlers import setup_handlers
+
+logger = logging.getLogger(__name__)
 
 
 async def check_reminders(bot: Bot, db: Database):
@@ -30,9 +33,9 @@ async def check_reminders(bot: Bot, db: Database):
                             )
                             await db.mark_reminder_sent(booking.id)
                         except Exception:
-                            pass
+                            logger.exception("Failed to send reminder to user %s", booking.user_id)
         except Exception:
-            pass
+            logger.exception("Error in reminder check loop")
 
         await asyncio.sleep(60)
 

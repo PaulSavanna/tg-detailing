@@ -1,43 +1,43 @@
-# 🚗 TG Detailing Booking Bot
+# TG Detailing Booking Bot
 
-Бот для записи в детейлинг-студию в Telegram.
+Telegram bot for booking detailing studio appointments.
 
-## Возможности
+## Features
 
-- 🔧 Услуги с ценами и описаниями
-- 🚗 Указание марки авто
-- 📅 Выбор даты и времени
-- 📋 Мои записи + отмена
-- ⏰ Напоминание за час до визита
+- Services with prices and descriptions
+- Car brand selection
+- Date and time picker
+- My bookings + cancel
+- Reminder 1 hour before visit
 
-## Установка
+## Setup
 
 ```bash
 pip install -r requirements.txt
 cp .env.example .env
-# Заполни BOT_TOKEN и настройки
+# Fill in BOT_TOKEN and settings
 python -m bot.main
 ```
 
-## Настройка
+## Configuration
 
 ```env
-BOT_TOKEN=токен бота
-STUDIO_NAME=Детейлинг Студия
+BOT_TOKEN=bot token
+STUDIO_NAME=Detailing Studio
 WORK_START=09:00
 WORK_END=20:00
 SLOT_MINUTES=120
 ```
 
-## Как записаться
+## How to book
 
-1. Нажми «Записаться»
-2. Выбери услугу
-3. Напиши марку авто
-4. Выбери дату и время
-5. Готово! Напоминание за час
+1. Tap "Book"
+2. Select a service
+3. Enter your car brand
+4. Pick date and time
+5. Done! Reminder 1 hour before
 
-## Команды
+## Commands
 
-- `/start` — главное меню
-- `/help` — помощь
+- `/start` — main menu
+- `/help` — help
